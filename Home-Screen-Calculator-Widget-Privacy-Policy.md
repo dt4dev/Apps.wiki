@@ -1,4 +1,4 @@
-This privacy policy explains how WCalc ("we" or "us") collects, uses, and discloses information about you. This privacy policy applies to the WCalc mobile application (the "App") and all associated websites and services.
+This privacy policy explains how Home Screen Calculator Widget ("we" or "us") collects, uses, and discloses information about you. This privacy policy applies to the Home Screen Calculator Widget mobile application (the "App") and all associated websites and services.
 
 ### Information We Collect
 We do not collect any personal information about you through the App. We do not collect information about your location, browsing history, or any other personal information.
