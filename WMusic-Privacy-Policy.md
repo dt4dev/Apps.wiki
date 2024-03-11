@@ -1,4 +1,4 @@
-This privacy policy explains how Home Screen Music Player ("we" or "us") collects, uses, and discloses information about you. This privacy policy applies to the Home Screen Music Player mobile application (the "App") and all associated websites and services.
+This privacy policy explains how WMusic ("we" or "us") collects, uses, and discloses information about you. This privacy policy applies to the WMusic mobile application (the "App") and all associated websites and services.
 
 ### Information We Collect
 We do not collect any personal information about you through the App. We do not collect information about your location, browsing history, or any other personal information.
