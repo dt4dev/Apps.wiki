@@ -1,4 +1,4 @@
-This privacy policy explains how Home Screen Sticky Note ("we" or "us") collects, uses, and discloses information about you. This privacy policy applies to the Home Screen Sticky Note mobile application (the "App") and all associated websites and services.
+This privacy policy explains how WSticky ("we" or "us") collects, uses, and discloses information about you. This privacy policy applies to the WSticky mobile application (the "App") and all associated websites and services.
 
 ### Information We Collect
 We do not collect any personal information about you through the App. We do not collect information about your location, browsing history, or any other personal information.
